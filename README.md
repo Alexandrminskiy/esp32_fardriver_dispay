@@ -1,4 +1,8 @@
 # E-BIKE DASH — бортовой компьютер электромопеда
+<img width="1672" height="941" alt="Крупный план синего OLED-дисплея электровелосипеда" src="https://github.com/user-attachments/assets/ee352162-628a-4740-930a-9b05bc184c58" />
+<img width="1423" height="553" alt="IMG_20261218_143155" src="https://github.com/user-attachments/assets/10dabd21-a65d-45fe-beed-1e1ba6e173d1" />
+<img width="1625" height="625" alt="IMG_20261218_143201" src="https://github.com/user-attachments/assets/8333287a-762e-4403-833f-c10fbadc18e2" />
+<img width="1225" height="503" alt="IMG_20261218_143232" src="https://github.com/user-attachments/assets/df424679-4b0e-4d40-915f-8de03e602920" />
 
 Прошивка для ESP32-WROOM-32 с экраном NV3007 2.79" (428×142, LVGL 8.3) и
 Android-приложение-компаньон. Панель подключается к контроллеру **Fardriver**
